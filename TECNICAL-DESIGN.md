@@ -1,5 +1,3 @@
-# AGENTS.md
-
 ## Project Overview
 This is a social media API (DevBook) built with Go, featuring user management, publications, followers system, and authentication using JWT tokens.
 
